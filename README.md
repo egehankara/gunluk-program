@@ -1,4 +1,4 @@
-# Afiş Şablonu
+# Günlük Program
 
 Fotoğrafını, logonu ve rengini seç, yazıları doldur, program afişini PNG olarak indir.
 
@@ -15,7 +15,7 @@ Fotoğrafını, logonu ve rengini seç, yazıları doldur, program afişini PNG 
    **Fotoğraf ayarları** bölümünden fotoğrafı gizleyebilir, büyütüp küçültebilir, taşıyabilir,
    aynalayabilir, beyaz kenar ve zemin gölgesi ekleyip kaldırabilirsin.
 4. Başlığı ve etkinlik satırlarını yaz.
-5. **PNG indir** düğmesine bas. Çıktı 2000×1780 piksel `afis.png` dosyasıdır.
+5. **PNG indir** düğmesine bas. Çıktı 2000×1780 piksel `gunluk-program.png` dosyasıdır.
 
 Fotoğraf seçmezsen siluet, logo seçmezsen "LOGO" yazısı görünür.
 
