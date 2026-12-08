@@ -4,9 +4,16 @@ Fotoğrafını, logonu ve rengini seç, yazıları doldur, program afişini PNG 
 
 ![Örnek afiş](ornek.png)
 
+## Nasıl açılır?
+
+- **İndirmeden:** [egehankara.github.io/gunluk-program](https://egehankara.github.io/gunluk-program/) adresini aç, hemen kullan. İnternet gerekir.
+- **İndirerek:** [son sürümden](https://github.com/egehankara/gunluk-program/releases/latest) `index.html` dosyasını indir ve tarayıcıda aç. Kurulum gerekmez, internetsiz çalışır.
+
+İki yolun kayıtları ayrıdır: birinde yazdıkların diğerinde görünmez.
+
 ## Kullanım
 
-1. `index.html` dosyasını indir ve tarayıcıda aç. Kurulum gerekmez, internetsiz çalışır.
+1. Aracı yukarıdaki iki yoldan biriyle aç.
 2. **Kişi fotoğrafı:** arka planı silinmiş (şeffaf) bir PNG veya WebP seç.
 3. **Logo** ve **ana renk** seç.
    **Logo ayarları** bölümünden boyutu ve yeri değiştirebilir, altına yazı ekleyebilir,
