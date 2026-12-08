@@ -9,6 +9,11 @@ Fotoğrafını, logonu ve rengini seç, yazıları doldur, program afişini PNG 
 1. `index.html` dosyasını indir ve tarayıcıda aç. Kurulum gerekmez, internetsiz çalışır.
 2. **Kişi fotoğrafı:** arka planı silinmiş (şeffaf) bir PNG veya WebP seç.
 3. **Logo** ve **ana renk** seç.
+   **Logo ayarları** bölümünden boyutu ve yeri değiştirebilir, altına yazı ekleyebilir,
+   beyaz kenar veya daire zemin açıp kapatabilirsin.
+   Logo istemiyorsan **Logoyu göster** işaretini kaldır. Logo için şeffaf PNG en iyi sonucu verir.
+   **Fotoğraf ayarları** bölümünden fotoğrafı gizleyebilir, büyütüp küçültebilir, taşıyabilir,
+   aynalayabilir, beyaz kenar ve zemin gölgesi ekleyip kaldırabilirsin.
 4. Başlığı ve etkinlik satırlarını yaz.
 5. **PNG indir** düğmesine bas. Çıktı 2000×1780 piksel `afis.png` dosyasıdır.
 
@@ -19,6 +24,11 @@ Fotoğraf seçmezsen siluet, logo seçmezsen "LOGO" yazısı görünür.
 Araç arka planı kendisi silmez. Telefonunun galerisindeki kesip çıkarma özelliğini,
 bir görsel düzenleyiciyi veya [rembg](https://github.com/danielgatis/rembg) aracını
 kullanabilirsin.
+
+- Arka plan silme: [Pixlr](https://pixlr.com/ai/remove-bg), [Pixelcut](https://www.pixelcut.ai/background-remover/png)
+- Yalnızca biçim çevirme (arka planı silmez): [CloudConvert](https://cloudconvert.com/jpg-to-png), [Convertio](https://convertio.co/jpg-png/)
+
+Bu siteler bu projeye ait değildir, resmini onlara yüklemiş olursun. Ücretsiz kullanım sınırları olabilir.
 
 ## Gizlilik
 
