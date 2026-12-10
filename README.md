@@ -21,8 +21,11 @@ Fotoğrafını, logonu ve rengini seç, yazıları doldur, program afişini PNG 
    Logo istemiyorsan **Logoyu göster** işaretini kaldır. Logo için şeffaf PNG en iyi sonucu verir.
    **Fotoğraf ayarları** bölümünden fotoğrafı gizleyebilir, büyütüp küçültebilir, taşıyabilir,
    aynalayabilir, beyaz kenar ve zemin gölgesi ekleyip kaldırabilirsin.
-4. Başlığı ve etkinlik satırlarını yaz.
+4. Başlığı ve etkinlik satırlarını yaz. Tarih noktayla (09.12.2026), saat iki noktayla (13:00) yazılır.
+   Başlığın yanındaki ↺ düğmesi başlığı yeniden **GÜNLÜK PROGRAM** yapar.
 5. **PNG indir** düğmesine bas. Çıktı 2000×1780 piksel `gunluk-program.png` dosyasıdır.
+
+Her açılışta başlık **GÜNLÜK PROGRAM**, tek satır da **OFİS / TOPLANTI**, bugünün tarihi ve şu anki saat olarak gelir.
 
 Fotoğraf seçmezsen siluet, logo seçmezsen "LOGO" yazısı görünür.
 
@@ -39,8 +42,8 @@ Bu siteler bu projeye ait değildir, resmini onlara yüklemiş olursun. Ücretsi
 
 ## Gizlilik
 
-Resimler ve yazılar hiçbir yere gönderilmez. Bir dahaki açılışta gelsinler diye
-yalnızca tarayıcının yerel deposunda tutulur. Depoda yer kalmazsa kaydedilmeyebilir.
+Resimler ve yazılar hiçbir yere gönderilmez. Resimler ve ayarlar bir dahaki açılışta
+gelsinler diye yalnızca tarayıcının yerel deposunda tutulur. Depoda yer kalmazsa kaydedilmeyebilir.
 
 ## Lisans
 
