@@ -7,7 +7,7 @@ Fotoğrafını, logonu ve rengini seç, yazıları doldur, program afişini PNG 
 ## Nasıl açılır?
 
 - **İndirmeden:** [egehankara.github.io/gunluk-program](https://egehankara.github.io/gunluk-program/) adresini aç, hemen kullan. İnternet gerekir.
-- **İndirerek:** [son sürümden](https://github.com/egehankara/gunluk-program/releases/latest) `index.html` dosyasını indir ve tarayıcıda aç. Kurulum gerekmez, internetsiz çalışır.
+- **İndirerek:** [son sürümden](https://github.com/egehankara/gunluk-program/releases/latest) `gunluk-program-v3.0.html` gibi adlandırılmış HTML dosyasını indir ve tarayıcıda aç. Kurulum gerekmez, internetsiz çalışır.
 
 İki yolun kayıtları ayrıdır: birinde yazdıkların diğerinde görünmez.
 
